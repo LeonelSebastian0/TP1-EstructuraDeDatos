@@ -21,7 +21,7 @@ public class ejercicio4 {
             patentes[i] = datos.next();
 
             System.out.println("Ingrese el nombre y apellido del chofer:");
-            datos.nextLine(); 
+            datos.nextLine();
             choferes[i] = datos.nextLine();
 
             String carga;
